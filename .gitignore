@@ -1,0 +1,37 @@
+# === Gradle files ===
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# === IDE files ===
+*.iml
+.idea/
+*.iws
+*.ipr
+
+# Eclipse
+.settings/
+.project
+.classpath
+.factorypath
+bin/
+
+# VSCode
+.vscode/
+
+# === OS / Misc ===
+.DS_Store
+Thumbs.db
+
+# === Logs / Temp ===
+*.log
+*.tmp
+*.swp
+
+# === Executables / Scripts ===
+gradlew.bat
+gradlew
+
+# === Ignore .env or other secrets if used ===
+*.env
+
